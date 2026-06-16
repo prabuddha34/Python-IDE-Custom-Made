@@ -17,8 +17,8 @@ A lightweight Python code editor and execution environment built using Tkinter.
 * Built-in output console
 
 ## Screenshots
+<img width="1919" height="1016" alt="Screenshot 2026-06-16 192548" src="https://github.com/user-attachments/assets/7f95fd79-e50e-4d1f-9e70-5f87acfde815" />
 
-Add screenshots here after uploading them to the repository.
 
 ## Technologies Used
 
